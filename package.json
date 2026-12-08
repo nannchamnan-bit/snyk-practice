@@ -1,0 +1,14 @@
+{
+  "name": "snyk-practice",
+  "version": "1.0.0",
+  "description": "Practice project for Snyk code analysis (intentionally vulnerable)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.4",
+    "mysql": "2.15.0"
+  }
+}
